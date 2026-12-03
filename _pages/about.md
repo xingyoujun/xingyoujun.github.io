@@ -17,7 +17,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 🧑 About me
-I am currently a first-year Ph.D. student at [Nanyang Technological University](https://www.ntu.edu.sg/), working under the supervision of [Prof. Ziwei Wang](https://ziweiwangthu.github.io/) in [PINE Lab](https://pine-lab-ntu.github.io/).
+I am currently a second-year Ph.D. student at [Nanyang Technological University](https://www.ntu.edu.sg/), working under the supervision of [Prof. Ziwei Wang](https://ziweiwangthu.github.io/) in [PINE Lab](https://pine-lab-ntu.github.io/).
 I received the Master degree at [Tsinghua University](https://www.tsinghua.edu.cn/en/), where I was advised by [Prof. Haoqian Wang](https://www.sigs.tsinghua.edu.cn/whq/). 
 Prior to that, I received my B.Eng. degree in Electronic and Information Engineering from [Tongji University](https://en.tongji.edu.cn/). 
 
@@ -28,7 +28,8 @@ My current research focuses on Embodied AI, with particular emphasis on world mo
 <br>
 
 # 🔥 News
-* 2026.11:  🚀 USDCraft is open-sourced !!! The [code](https://github.com/NVlabs/USDCraft) and the [USDCraft-10K dataset](https://huggingface.co/datasets/nvidia/USDCraft-10K) are released.
+* 2026.12:  🚀 USDCraft v2 is released and open-sourced !!! Check out the [paper](https://arxiv.org/abs/2612.03411), [project page](https://nvlabs.github.io/USDCraft/v2/), [code](https://github.com/NVlabs/USDCraft), and [USDCraft-Daily-10K dataset](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K).
+* 2026.11:  🚀 USDCraft is open-sourced !!! The [code](https://github.com/NVlabs/USDCraft/tree/v1) and the [USDCraft-10K dataset](https://huggingface.co/datasets/nvidia/USDCraft-10K) are released.
 * 2026.10:  🚀 USDCraft is released on [arXiv](https://arxiv.org/abs/2610.11322) !!! Check out the [project page](https://nvlabs.github.io/USDCraft/v1/).
 * 2026.06:  🎉🎉 1 paper accepted to IROS 2026 !!!
 * 2026.04:  🎉🎉 1 paper accepted to SIGGRAPH 2026 !!!
@@ -48,12 +49,24 @@ My current research focuses on Embodied AI, with particular emphasis on world mo
 
 # ⭐ Selected Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/usdcraft_v2.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<a href="https://arxiv.org/abs/2612.03411" style="font-size: 22px; color: #483D8B; text-decoration: none">**USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation**</a><br>
+<span style="font-size: 18px;">**Chuanrui Zhang**, Duomin Wang†, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang</span><br>
+<span style="font-size: 18px;">[**Website**](https://nvlabs.github.io/USDCraft/v2/) [**Paper**](https://arxiv.org/abs/2612.03411)   [**Code**](https://github.com/NVlabs/USDCraft)   [**Dataset**](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K)</span>
+
+<span style="font-size: 18px;">-  We present USDCraft v2, a self-improving physics-typed programmatic modeling framework where a coding agent generates coupled rigid, rod, shell, and volume assets and persists simulation fixes in the harness, enabling sim-to-real deformable manipulation.</span>
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/usdcraft.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 <a href="https://arxiv.org/abs/2610.11322" style="font-size: 22px; color: #483D8B; text-decoration: none">**USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation**</a><br>
 <span style="font-size: 18px;">**Chuanrui Zhang**, Zaijia Yang, Duomin Wang†, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang</span><br>
-<span style="font-size: 18px;">[**Website**](https://nvlabs.github.io/USDCraft/v1/) [**Paper**](https://arxiv.org/abs/2610.11322)   [**Code**](https://github.com/NVlabs/USDCraft)   [**Dataset**](https://huggingface.co/datasets/nvidia/USDCraft-10K)</span>
+<span style="font-size: 18px;">[**Website**](https://nvlabs.github.io/USDCraft/v1/) [**Paper**](https://arxiv.org/abs/2610.11322)   [**Code**](https://github.com/NVlabs/USDCraft/tree/v1)   [**Dataset**](https://huggingface.co/datasets/nvidia/USDCraft-10K)</span>
 
 <span style="font-size: 18px;">-  We present USDCraft, a framework in which a pretrained LLM writes and revises executable programs for simulation-ready articulated assets, grounded in measured source geometry, enabling real-to-sim-to-real robot manipulation.</span>
 
